@@ -22,7 +22,9 @@ pub use self::expect_string::*;
 mod expect_email;
 pub use self::expect_email::*;
 
+#[cfg(feature = "chrono")]
 mod expect_iso_date_time;
+#[cfg(feature = "chrono")]
 pub use self::expect_iso_date_time::*;
 
 mod expect_uuid;

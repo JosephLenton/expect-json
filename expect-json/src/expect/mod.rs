@@ -4,6 +4,7 @@ use crate::expect::ops::ExpectArray;
 use crate::expect::ops::ExpectEmail;
 use crate::expect::ops::ExpectFloat;
 use crate::expect::ops::ExpectInteger;
+#[cfg(feature = "chrono")]
 use crate::expect::ops::ExpectIsoDateTime;
 use crate::expect::ops::ExpectObject;
 use crate::expect::ops::ExpectString;
@@ -203,6 +204,8 @@ pub fn array() -> ExpectArray {
 /// #
 /// # Ok(()) }
 /// ```
+#[cfg(feature = "chrono")]
+#[cfg_attr(docsrs, doc(cfg(feature = "chrono")))]
 pub fn iso_date_time() -> ExpectIsoDateTime {
     ExpectIsoDateTime::new()
 }
